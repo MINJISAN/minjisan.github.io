@@ -37,7 +37,7 @@ const thumbMap = {
   'suldambal': 'assets/works/suldambal/suldambal_thumb.jpg',
   'sunsetblue': 'assets/works/sunsetblue/sunsetblue_thumb.png',
   'train91': 'assets/works/train91/train91_thumb.png',
-  'zeroone-sound': 'assets/works/zeroone/N4_still.jpg',
+  'zeroone-sound': 'assets/works/zeroone/N4_55s.jpg',
   'bathysphere-sound': 'assets/works/bathysphere/BTSP_Scr_2.png',
   'zeroone': 'assets/works/zeroone/N4_55s.jpg',
   'useless-table': 'assets/works/useless-table/useless-table_thumb.png'

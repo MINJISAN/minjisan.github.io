@@ -596,7 +596,7 @@ const defaultWorks = [
     "type": "audio",
     "status": "Complete",
     "src": "assets/works/zeroone/bgm/N1.mp3",
-    "thumb": "assets/works/zeroone/N4_still.jpg",
+    "thumb": "assets/works/zeroone/N4_55s.jpg",
     "description": "ZER01NE 전시 영상 OS의 음악과 사운드. 생활권 4곳(광장·물류센터·공원·랜드마크)의 BGM과 OS Mobile을 작곡하고, 내레이션·앰비언스 믹스와 HUD 효과음 라이브러리를 제작했다.",
     "role": "음악 / 사운드 디자인 / SFX",
     "form": "전시 영상",
@@ -2210,7 +2210,7 @@ const defaultWorks = [
     ],
     "description": "Florence + The Machine <How Big, How Blue, How Beautiful>의 팬메이드 부클릿"
   }
-];;;;;;;;;;;;;;
+];;;;;;;;;;;;;;;
 
 function getThumb(work) {
   if (typeof thumbMap !== 'undefined' && thumbMap[work.id]) return thumbMap[work.id];
