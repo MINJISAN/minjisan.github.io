@@ -410,6 +410,14 @@ const defaultCareer = [
   {
     "section": "Exhibition",
     "year": "2026",
+    "title": "OS",
+    "medium": "전시 영상",
+    "role": "영상 편집 / 모션그래픽 / 사운드 디자인 / SFX",
+    "venue": "현대차그룹 양재사옥 오픈 스테이지 · ZER01NE"
+  },
+  {
+    "section": "Exhibition",
+    "year": "2026",
     "title": "BATHYSPHERE",
     "medium": "게임",
     "role": "게임 디렉터",
@@ -527,7 +535,7 @@ const defaultCareer = [
     "role": "게임 디렉터",
     "venue": "2024 서울코믹월드 WINTER · base0"
   }
-];
+];;
 
 const defaultWorks = [
   {
@@ -538,12 +546,12 @@ const defaultWorks = [
     "type": "video",
     "status": "Complete",
     "src": "assets/works/zeroone/N0_540p.mp4",
-    "thumb": "assets/works/zeroone/N1_still.jpg",
-    "description": "현대차그룹 양재사옥 로비 오픈 스테이지에서 상영된 인터랙티브 전시 영상. 관객이 등록한 '시민권'에 따라 스마트시티 에이전트 '브이'가 각자의 생활권(광장·물류센터·공원·랜드마크)을 안내한다.\n라이다 포인트클라우드와 메타휴먼 촬영본을 편집하고, 내레이션·앰비언스 믹스와 HUD 효과음 라이브러리를 제작해 큐시트에 맞춰 배치했다.",
-    "role": "영상 편집 / 사운드 디자인 / SFX",
+    "thumb": "assets/works/zeroone/N4_55s.jpg",
+    "description": "현대차그룹 양재사옥 로비 오픈 스테이지에서 상영된 인터랙티브 전시 영상. 관객이 등록한 '시민권'에 따라 스마트시티 에이전트 '브이'가 각자의 생활권(광장·물류센터·공원·랜드마크)을 안내한다.\n라이다 포인트클라우드와 메타휴먼 촬영본을 편집하고 모션그래픽을 제작했으며, 내레이션·앰비언스 믹스와 HUD 효과음을 제작했다.",
+    "role": "영상 편집 / 모션그래픽 / 사운드 디자인 / SFX",
     "form": "전시 영상",
     "venue": "현대차그룹 양재사옥 오픈 스테이지",
-    "by": "ZER01NE",
+    "by": "V",
     "date": "2026.10",
     "note": "인트로 1편 + 생활권 4편 · 4K · 각 약 2분",
     "credits": "Edit · Sound · SFX: minjisan",
@@ -593,7 +601,7 @@ const defaultWorks = [
     "role": "음악 / 사운드 디자인 / SFX",
     "form": "전시 영상",
     "venue": "현대차그룹 양재사옥 오픈 스테이지",
-    "by": "ZER01NE",
+    "by": "V",
     "date": "2026.10",
     "credits": "Music · Sound · SFX minjisan",
     "media": [
@@ -1096,13 +1104,53 @@ const defaultWorks = [
     "ytThumbCustom": false
   },
   {
+    "id": "gabriel-sound",
+    "title": "가브리엘의 나팔",
+    "genre": "Sound",
+    "year": "2023",
+    "type": "audio",
+    "status": "Complete",
+    "src": "assets/works/gabriel/bgm/apeirophobia.mp3",
+    "thumb": "assets/works/gabriel/gabriel_thumb.png",
+    "description": "인터랙티브 미디어아트 가브리엘의 나팔의 사운드. 전시 속 네 개의 이야기를 위한 트랙.",
+    "role": "음악 / 사운드 디자인",
+    "form": "인터랙티브 미디어아트",
+    "venue": "2023 Art & Technology Conference",
+    "by": "PCM (Pulse-Code Modulators)",
+    "date": "2023.11.24 - 28",
+    "note": "",
+    "credits": "Music · Sound Design 민지산",
+    "media": [
+      {
+        "type": "audio",
+        "src": "assets/works/gabriel/bgm/apeirophobia.mp3",
+        "caption": "Apeirophobia (3:30)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/gabriel/bgm/chlamydosaurus-kingii.mp3",
+        "caption": "Chlamydosaurus Kingii (4:35)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/gabriel/bgm/convallaria-majalis.mp3",
+        "caption": "Convallaria majalis (3:22)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/gabriel/bgm/dendrophleps-semihyalina.mp3",
+        "caption": "Dendrophleps semihyalina (3:40)"
+      }
+    ]
+  },
+  {
     "id": "ibyeol",
     "title": "이 별",
     "genre": "Sound",
     "year": "2023",
     "type": "audio",
     "status": "Complete",
-    "src": "Resource/audio/ibyeol.mp3",
+    "src": "assets/works/ibyeol/bgm/main-theme.mp3",
     "description": "",
     "role": "음향 / 음악",
     "form": "연극",
@@ -1115,7 +1163,13 @@ const defaultWorks = [
     "media": [
       {
         "type": "audio",
-        "src": "Resource/audio/ibyeol.mp3"
+        "src": "assets/works/ibyeol/bgm/main-theme.mp3",
+        "caption": "Main Theme (6:15)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/ibyeol/bgm/house.mp3",
+        "caption": "House (2:24)"
       }
     ],
     "by": "팀 나선"
@@ -1475,6 +1529,279 @@ const defaultWorks = [
     "ytThumbCustom": false
   },
   {
+    "id": "byeolmuri-sound",
+    "title": "별무리",
+    "genre": "Sound",
+    "year": "2020",
+    "type": "audio",
+    "status": "Complete",
+    "src": "assets/works/byeolmuri/bgm/open.mp3",
+    "thumb": "assets/works/byeolmuri/DSC1711.jpg",
+    "description": "연극 별무리의 음악과 사운드. 오프닝과 집 두 곡의 BGM과 함께, 장면 전환 큐와 모텔·병실·볼룸·빗소리 등 공간별 앰비언스, 엘리베이터·추락 같은 효과음을 제작했다.",
+    "role": "음향 / 음악",
+    "form": "연극",
+    "venue": "서강대학교 메리홀 · 동양아트홀",
+    "by": "구상성단작전",
+    "date": "2019.11.14 - 16 / 2020.11.11",
+    "note": "",
+    "credits": "Music · Sound Design 민지산",
+    "media": [
+      {
+        "type": "audio",
+        "src": "assets/works/byeolmuri/bgm/open.mp3",
+        "caption": "Open (1:03)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/byeolmuri/bgm/house.mp3",
+        "caption": "House (2:20)"
+      },
+      {
+        "type": "sfx",
+        "label": "SFX — 효과음",
+        "items": [
+          {
+            "name": "Beep",
+            "src": "assets/works/byeolmuri/sfx/beep.mp3",
+            "dur": "1.4s"
+          },
+          {
+            "name": "Roommate Thumping",
+            "src": "assets/works/byeolmuri/sfx/roommate-thumping.mp3",
+            "dur": "3.1s"
+          },
+          {
+            "name": "Door Closes",
+            "src": "assets/works/byeolmuri/sfx/door-closes.mp3",
+            "dur": "27.4s"
+          },
+          {
+            "name": "Blender — Start",
+            "src": "assets/works/byeolmuri/sfx/blender-start.mp3",
+            "dur": "32.0s"
+          },
+          {
+            "name": "Blender — Short",
+            "src": "assets/works/byeolmuri/sfx/blender-short.mp3",
+            "dur": "15.3s"
+          },
+          {
+            "name": "Blender — Stop",
+            "src": "assets/works/byeolmuri/sfx/blender-stop.mp3",
+            "dur": "2.9s"
+          },
+          {
+            "name": "Elevator — Arrival",
+            "src": "assets/works/byeolmuri/sfx/elevator-arrival.mp3",
+            "dur": "7.9s"
+          },
+          {
+            "name": "Elevator — Door Open",
+            "src": "assets/works/byeolmuri/sfx/elevator-door-open.mp3",
+            "dur": "6.6s"
+          },
+          {
+            "name": "Elevator — Door Close",
+            "src": "assets/works/byeolmuri/sfx/elevator-door-close.mp3",
+            "dur": "9.3s"
+          },
+          {
+            "name": "Elevator — Door Open & Close",
+            "src": "assets/works/byeolmuri/sfx/elevator-door-open-close.mp3",
+            "dur": "14.8s"
+          },
+          {
+            "name": "Elevator — Ride",
+            "src": "assets/works/byeolmuri/sfx/elevator-ride.mp3",
+            "dur": "1:38"
+          },
+          {
+            "name": "Fall I",
+            "src": "assets/works/byeolmuri/sfx/fall-1.mp3",
+            "dur": "7.1s"
+          },
+          {
+            "name": "Fall II",
+            "src": "assets/works/byeolmuri/sfx/fall-2.mp3",
+            "dur": "12.1s"
+          },
+          {
+            "name": "Fall III",
+            "src": "assets/works/byeolmuri/sfx/fall-3.mp3",
+            "dur": "16.3s"
+          },
+          {
+            "name": "Fall & Crash I",
+            "src": "assets/works/byeolmuri/sfx/fall-crash-1.mp3",
+            "dur": "19.2s"
+          },
+          {
+            "name": "Fall & Crash III",
+            "src": "assets/works/byeolmuri/sfx/fall-crash-3.mp3",
+            "dur": "22.6s"
+          },
+          {
+            "name": "Unidentified",
+            "src": "assets/works/byeolmuri/sfx/unidentified.mp3",
+            "dur": "58.2s"
+          },
+          {
+            "name": "Ballroom Transition",
+            "src": "assets/works/byeolmuri/sfx/ballroom-transition.mp3",
+            "dur": "17.2s"
+          }
+        ]
+      },
+      {
+        "type": "sfx",
+        "label": "Cues — 장면 전환 · 구축/해체 (S1–S8)",
+        "items": [
+          {
+            "name": "Fall (Master)",
+            "src": "assets/works/byeolmuri/sfx/fall-master.mp3",
+            "dur": "2:08"
+          },
+          {
+            "name": "Transition — Hospital",
+            "src": "assets/works/byeolmuri/sfx/transition-hospital.mp3",
+            "dur": "5:10"
+          },
+          {
+            "name": "S1 Build",
+            "src": "assets/works/byeolmuri/sfx/s1-build.mp3",
+            "dur": "10.1s"
+          },
+          {
+            "name": "S1 Collapse",
+            "src": "assets/works/byeolmuri/sfx/s1-collapse.mp3",
+            "dur": "10.1s"
+          },
+          {
+            "name": "S2 Build",
+            "src": "assets/works/byeolmuri/sfx/s2-build.mp3",
+            "dur": "18.4s"
+          },
+          {
+            "name": "S2 Collapse",
+            "src": "assets/works/byeolmuri/sfx/s2-collapse.mp3",
+            "dur": "10.1s"
+          },
+          {
+            "name": "S3 Build",
+            "src": "assets/works/byeolmuri/sfx/s3-build.mp3",
+            "dur": "11.6s"
+          },
+          {
+            "name": "S4 Build",
+            "src": "assets/works/byeolmuri/sfx/s4-build.mp3",
+            "dur": "20.3s"
+          },
+          {
+            "name": "S4 Collapse",
+            "src": "assets/works/byeolmuri/sfx/s4-collapse.mp3",
+            "dur": "10.5s"
+          },
+          {
+            "name": "S5 Build",
+            "src": "assets/works/byeolmuri/sfx/s5-build.mp3",
+            "dur": "19.0s"
+          },
+          {
+            "name": "S5 Collapse",
+            "src": "assets/works/byeolmuri/sfx/s5-collapse.mp3",
+            "dur": "12.6s"
+          },
+          {
+            "name": "S6 Build",
+            "src": "assets/works/byeolmuri/sfx/s6-build.mp3",
+            "dur": "17.4s"
+          },
+          {
+            "name": "S6 Collapse",
+            "src": "assets/works/byeolmuri/sfx/s6-collapse.mp3",
+            "dur": "12.2s"
+          },
+          {
+            "name": "S7 Build",
+            "src": "assets/works/byeolmuri/sfx/s7-build.mp3",
+            "dur": "19.3s"
+          },
+          {
+            "name": "S7 Collapse",
+            "src": "assets/works/byeolmuri/sfx/s7-collapse.mp3",
+            "dur": "12.7s"
+          },
+          {
+            "name": "S8 Build",
+            "src": "assets/works/byeolmuri/sfx/s8-build.mp3",
+            "dur": "18.1s"
+          },
+          {
+            "name": "S8 Collapse",
+            "src": "assets/works/byeolmuri/sfx/s8-collapse.mp3",
+            "dur": "10.1s"
+          }
+        ]
+      },
+      {
+        "type": "sfx",
+        "label": "Ambience — 공간 앰비언스",
+        "items": [
+          {
+            "name": "Motel",
+            "src": "assets/works/byeolmuri/sfx/amb-motel.mp3",
+            "dur": "2:47"
+          },
+          {
+            "name": "Hospital",
+            "src": "assets/works/byeolmuri/sfx/amb-hospital.mp3",
+            "dur": "3:09"
+          },
+          {
+            "name": "Hospital (Beat)",
+            "src": "assets/works/byeolmuri/sfx/amb-hospital-beat.mp3",
+            "dur": "3:12"
+          },
+          {
+            "name": "Ballroom",
+            "src": "assets/works/byeolmuri/sfx/amb-ballroom.mp3",
+            "dur": "2:14"
+          },
+          {
+            "name": "Rain I",
+            "src": "assets/works/byeolmuri/sfx/amb-rain-1.mp3",
+            "dur": "3:50"
+          },
+          {
+            "name": "Rain II",
+            "src": "assets/works/byeolmuri/sfx/amb-rain-2.mp3",
+            "dur": "1:58"
+          },
+          {
+            "name": "Sign Language I",
+            "src": "assets/works/byeolmuri/sfx/amb-sign-language-1.mp3",
+            "dur": "3:12"
+          },
+          {
+            "name": "Sign Language II",
+            "src": "assets/works/byeolmuri/sfx/amb-sign-language-2.mp3",
+            "dur": "3:13"
+          },
+          {
+            "name": "Ambience",
+            "src": "assets/works/byeolmuri/sfx/amb-ambience.mp3",
+            "dur": "2:47"
+          },
+          {
+            "name": "Outdoor Party",
+            "src": "assets/works/byeolmuri/sfx/amb-outdoor-party.mp3",
+            "dur": "7:50"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "amugotdo",
     "title": "아무것도 기념하지 않는",
     "genre": "Originals",
@@ -1657,6 +1984,31 @@ const defaultWorks = [
     "youtube2": "https://youtu.be/GpNwfUwIxbM"
   },
   {
+    "id": "10-4-3-2-1-sound",
+    "title": "10 4 3 2 1",
+    "genre": "Sound",
+    "year": "2018",
+    "type": "audio",
+    "status": "Complete",
+    "src": "assets/works/10-4-3-2-1/bgm/10-4-3-2-1.mp3",
+    "thumb": "assets/works/10-4-3-2-1/1.png",
+    "description": "퍼포먼스 10 4 3 2 1의 음악. '일상 - 붕괴 - 그 이후'의 세 페이즈를 하나의 곡으로 이어간다.",
+    "role": "음악",
+    "form": "퍼포먼스",
+    "venue": "유진상가 / 서강대학교 이머시브 홀",
+    "by": "ㅁㅂㅅㅇ",
+    "date": "2018.10.02 - 06",
+    "note": "",
+    "credits": "Music · Sound Design 민지산",
+    "media": [
+      {
+        "type": "audio",
+        "src": "assets/works/10-4-3-2-1/bgm/10-4-3-2-1.mp3",
+        "caption": "10 4 3 2 1 (6:45)"
+      }
+    ]
+  },
+  {
     "id": "piruk-elapse",
     "title": "피륙elapse",
     "genre": "Originals",
@@ -1715,6 +2067,31 @@ const defaultWorks = [
       {
         "type": "image",
         "src": "assets/works/hapgyeok/합격을기원합니다포스터이미지.png"
+      }
+    ]
+  },
+  {
+    "id": "hapgyeok-sound",
+    "title": "합격을기원합니다",
+    "genre": "Sound",
+    "year": "2018",
+    "type": "audio",
+    "status": "Complete",
+    "src": "assets/works/hapgyeok/bgm/ending.mp3",
+    "thumb": "assets/works/hapgyeok/합격을기원합니다썸넬가안.png",
+    "description": "거리극 합격을기원합니다의 음악. 블루투스 헤드폰으로 관객에게 전달되는 엔딩 곡.",
+    "role": "음향 / 음악",
+    "form": "거리극",
+    "venue": "제1회 신촌거리예술축제",
+    "by": "사단법인 학교밖청소년학교",
+    "date": "2018.11.18",
+    "note": "",
+    "credits": "Music · Sound Design 민지산",
+    "media": [
+      {
+        "type": "audio",
+        "src": "assets/works/hapgyeok/bgm/ending.mp3",
+        "caption": "Ending (2:58)"
       }
     ]
   },
@@ -1833,7 +2210,7 @@ const defaultWorks = [
     ],
     "description": "Florence + The Machine <How Big, How Blue, How Beautiful>의 팬메이드 부클릿"
   }
-];;;;;;;
+];;;;;;;;;;;;;;
 
 function getThumb(work) {
   if (typeof thumbMap !== 'undefined' && thumbMap[work.id]) return thumbMap[work.id];

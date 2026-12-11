@@ -2,6 +2,7 @@
 const thumbMap = {
   '0-94376': 'assets/works/0-94376/KakaoTalk_20171120_102902388.jpg',
   '10-4-3-2-1': 'assets/works/10-4-3-2-1/1.png',
+  '10-4-3-2-1-sound': 'assets/works/10-4-3-2-1/1.png',
   '2004-simonoseki': 'assets/works/2004-simonoseki/2004-simonoseki_thumb.png',
   'amugotdo': 'assets/works/amugotdo/amugotdo_thumb.png',
   'barcode': 'assets/works/barcode/barcode_thumb.png',
@@ -9,11 +10,14 @@ const thumbMap = {
   'bathysphere': 'assets/works/bathysphere/BTSP_Scr_1.png',
   'beomram': 'assets/works/beomram/beomram_thumb.png',
   'byeolmuri': 'assets/works/byeolmuri/DSC1711.jpg',
+  'byeolmuri-sound': 'assets/works/byeolmuri/DSC1711.jpg',
   'cr3ature': 'assets/works/cr3ature/15.png',
   'demian': 'assets/works/demian/274923_95702_4611.png',
   'gabriel': 'assets/works/gabriel/gabriel_thumb.png',
+  'gabriel-sound': 'assets/works/gabriel/gabriel_thumb.png',
   'gyejeolpung': 'assets/works/gyejeolpung/바늘구멍하늘 시안1.png',
   'hapgyeok': 'assets/works/hapgyeok/합격을기원합니다썸넬가안.png',
+  'hapgyeok-sound': 'assets/works/hapgyeok/합격을기원합니다썸넬가안.png',
   'hapgyeok-ansan': 'assets/works/hapgyeok-ansan/안산(3).jpg',
   'hapgyeok-film': 'assets/works/hapgyeok-film/합격을기원합니다 엽서 앞면 png.png',
   'how-big-how-blue-how-beautiful-mqnbx9e1': 'assets/works/how-big-how-blue-how-beautiful-mqnbx9e1/1.png',
@@ -35,6 +39,6 @@ const thumbMap = {
   'train91': 'assets/works/train91/train91_thumb.png',
   'zeroone-sound': 'assets/works/zeroone/N4_still.jpg',
   'bathysphere-sound': 'assets/works/bathysphere/BTSP_Scr_2.png',
-  'zeroone': 'assets/works/zeroone/N1_still.jpg',
+  'zeroone': 'assets/works/zeroone/N4_55s.jpg',
   'useless-table': 'assets/works/useless-table/useless-table_thumb.png'
 };
