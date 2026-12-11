@@ -925,8 +925,8 @@ const defaultWorks = [
     "year": "2025",
     "type": "audio",
     "status": "Complete",
-    "src": "Resource/audio/6. Techno.mp3",
-    "description": "",
+    "src": "assets/works/barcode-2025/bgm/bike-race.mp3",
+    "description": "TOB Group의 무용 공연 BARCODE(2025 PAMS)의 음악. 자전거 경주, 채플린, 마술, 테크노, 트럭 등 장면별로 성격이 다른 트랙을 작곡·제작했다.",
     "role": "음향 / 음악",
     "form": "무용",
     "venue": "2025 PAMS · 대학로예술극장 대극장",
@@ -938,7 +938,33 @@ const defaultWorks = [
     "media": [
       {
         "type": "audio",
-        "src": "Resource/audio/6. Techno.mp3"
+        "src": "assets/works/barcode-2025/bgm/bike-race.mp3",
+        "caption": "Bike Race (2:17)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/barcode-2025/bgm/charlie.mp3",
+        "caption": "Charlie (2:13)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/barcode-2025/bgm/magic.mp3",
+        "caption": "Magic (3:15)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/barcode-2025/bgm/box-village.mp3",
+        "caption": "Box Village (4:39)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/barcode-2025/bgm/techno.mp3",
+        "caption": "Techno (5:44)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/barcode-2025/bgm/truck.mp3",
+        "caption": "Truck (6:36)"
       }
     ],
     "by": "TOB Group"
@@ -1807,7 +1833,7 @@ const defaultWorks = [
     ],
     "description": "Florence + The Machine <How Big, How Blue, How Beautiful>의 팬메이드 부클릿"
   }
-];;;;;
+];;;;;;;
 
 function getThumb(work) {
   if (typeof thumbMap !== 'undefined' && thumbMap[work.id]) return thumbMap[work.id];
