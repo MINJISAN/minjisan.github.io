@@ -647,7 +647,14 @@ body:has(.detail-dialog[open]) {
 
 .media-item {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.media-caption {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
 }
 
 .media-item > img,
@@ -670,11 +677,77 @@ body:has(.detail-dialog[open]) {
   display: grid;
   width: min(560px, 100%);
   gap: 24px;
-  padding: 48px 0;
+  padding: 16px 0 4px;
 }
 
 .audio-stage audio {
   width: 100%;
+}
+
+/* 효과음 보드: 짧은 SFX를 한 줄씩 나열, 누르면 재생 */
+.sfx-board {
+  width: 100%;
+  padding: 24px 0 8px;
+}
+
+.sfx-label {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sfx-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  border-top: 1px solid var(--soft-line);
+  border-left: 1px solid var(--soft-line);
+}
+
+.sfx-btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 40px;
+  padding: 10px 12px;
+  border: 0;
+  border-right: 1px solid var(--soft-line);
+  border-bottom: 1px solid var(--soft-line);
+  background: transparent;
+  color: var(--fg);
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sfx-btn:hover,
+.sfx-btn:focus-visible {
+  background: #151515;
+}
+
+.sfx-btn.playing {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.sfx-btn::before {
+  content: '\25B6';
+  margin-right: 8px;
+  font-size: 10px;
+  opacity: 0.6;
+}
+
+.sfx-btn.playing::before {
+  content: '\25A0';
+  opacity: 1;
+}
+
+.sfx-name {
+  flex: 1;
+}
+
+.sfx-dur {
+  font-size: 11px;
+  opacity: 0.6;
 }
 
 .empty-media {

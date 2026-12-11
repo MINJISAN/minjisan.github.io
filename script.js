@@ -531,6 +531,296 @@ const defaultCareer = [
 
 const defaultWorks = [
   {
+    "id": "zeroone",
+    "title": "OS",
+    "genre": "Video",
+    "year": "2026",
+    "type": "video",
+    "status": "Complete",
+    "src": "assets/works/zeroone/N0_540p.mp4",
+    "thumb": "assets/works/zeroone/N1_still.jpg",
+    "description": "현대차그룹 양재사옥 로비 오픈 스테이지에서 상영된 인터랙티브 전시 영상. 관객이 등록한 '시민권'에 따라 스마트시티 에이전트 '브이'가 각자의 생활권(광장·물류센터·공원·랜드마크)을 안내한다.\n라이다 포인트클라우드와 메타휴먼 촬영본을 편집하고, 내레이션·앰비언스 믹스와 HUD 효과음 라이브러리를 제작해 큐시트에 맞춰 배치했다.",
+    "role": "영상 편집 / 사운드 디자인 / SFX",
+    "form": "전시 영상",
+    "venue": "현대차그룹 양재사옥 오픈 스테이지",
+    "by": "ZER01NE",
+    "date": "2026.10",
+    "note": "인트로 1편 + 생활권 4편 · 4K · 각 약 2분",
+    "credits": "Edit · Sound · SFX: minjisan",
+    "media": [
+      {
+        "type": "video",
+        "src": "assets/works/zeroone/N0_540p.mp4",
+        "poster": "assets/works/zeroone/N0_still.jpg",
+        "caption": "인트로 — THE CITY IS ALREADY RUNNING"
+      },
+      {
+        "type": "video",
+        "src": "assets/works/zeroone/N1_540p.mp4",
+        "poster": "assets/works/zeroone/N1_still.jpg",
+        "caption": "광장 (리워드)"
+      },
+      {
+        "type": "video",
+        "src": "assets/works/zeroone/N2_540p.mp4",
+        "poster": "assets/works/zeroone/N2_still.jpg",
+        "caption": "물류센터 (출근)"
+      },
+      {
+        "type": "video",
+        "src": "assets/works/zeroone/N3_540p.mp4",
+        "poster": "assets/works/zeroone/N3_still.jpg",
+        "caption": "공원 (휴식)"
+      },
+      {
+        "type": "video",
+        "src": "assets/works/zeroone/N4_540p.mp4",
+        "poster": "assets/works/zeroone/N4_still.jpg",
+        "caption": "랜드마크 (운영자)"
+      }
+    ]
+  },
+  {
+    "id": "zeroone-sound",
+    "title": "OS",
+    "genre": "Sound",
+    "year": "2026",
+    "type": "audio",
+    "status": "Complete",
+    "src": "assets/works/zeroone/bgm/N1.mp3",
+    "thumb": "assets/works/zeroone/N4_still.jpg",
+    "description": "ZER01NE 전시 영상 OS의 음악과 사운드. 생활권 4곳(광장·물류센터·공원·랜드마크)의 BGM과 OS Mobile을 작곡하고, 내레이션·앰비언스 믹스와 HUD 효과음 라이브러리를 제작했다.",
+    "role": "음악 / 사운드 디자인 / SFX",
+    "form": "전시 영상",
+    "venue": "현대차그룹 양재사옥 오픈 스테이지",
+    "by": "ZER01NE",
+    "date": "2026.10",
+    "credits": "Music · Sound · SFX minjisan",
+    "media": [
+      {
+        "type": "audio",
+        "src": "assets/works/zeroone/bgm/N1.mp3",
+        "caption": "BGM — 광장 (리워드) (1:43)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/zeroone/bgm/N2.mp3",
+        "caption": "BGM — 물류센터 (출근) (2:27)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/zeroone/bgm/N3.mp3",
+        "caption": "BGM — 공원 (휴식) (3:43)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/zeroone/bgm/N4.mp3",
+        "caption": "BGM — 랜드마크 (운영자) (1:50)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/zeroone/bgm/os_mobile.mp3",
+        "caption": "BGM — OS Mobile (2:08)"
+      },
+      {
+        "type": "sfx",
+        "label": "HUD SFX — 화면 UI 효과음 라이브러리",
+        "items": [
+          {
+            "name": "Boot",
+            "src": "assets/works/zeroone/sfx/boot.mp3",
+            "dur": "1.2s"
+          },
+          {
+            "name": "Scan",
+            "src": "assets/works/zeroone/sfx/scan.mp3",
+            "dur": "0.8s"
+          },
+          {
+            "name": "Scan Complete A",
+            "src": "assets/works/zeroone/sfx/scan-complete-a-beep.mp3",
+            "dur": "0.4s"
+          },
+          {
+            "name": "Scan Complete B",
+            "src": "assets/works/zeroone/sfx/scan-complete-b-confirm.mp3",
+            "dur": "0.6s"
+          },
+          {
+            "name": "Scan Complete C",
+            "src": "assets/works/zeroone/sfx/scan-complete-c-verified.mp3",
+            "dur": "1.2s"
+          },
+          {
+            "name": "Confirm",
+            "src": "assets/works/zeroone/sfx/confirm.mp3",
+            "dur": "0.4s"
+          },
+          {
+            "name": "Alert",
+            "src": "assets/works/zeroone/sfx/alert.mp3",
+            "dur": "0.3s"
+          },
+          {
+            "name": "Pop",
+            "src": "assets/works/zeroone/sfx/pop.mp3",
+            "dur": "0.2s"
+          },
+          {
+            "name": "Blip",
+            "src": "assets/works/zeroone/sfx/blip.mp3",
+            "dur": "0.1s"
+          },
+          {
+            "name": "Tick",
+            "src": "assets/works/zeroone/sfx/tick.mp3",
+            "dur": "0.1s"
+          },
+          {
+            "name": "Glitch",
+            "src": "assets/works/zeroone/sfx/glitch.mp3",
+            "dur": "0.2s"
+          },
+          {
+            "name": "Whoosh",
+            "src": "assets/works/zeroone/sfx/whoosh.mp3",
+            "dur": "0.5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bathysphere-sound",
+    "title": "BATHYSPHERE",
+    "genre": "Sound",
+    "year": "2026",
+    "type": "audio",
+    "status": "Complete",
+    "src": "assets/works/bathysphere/bgm/title.mp3",
+    "thumb": "assets/works/bathysphere/BTSP_Scr_2.png",
+    "description": "호러 전략 어드벤처 게임 BATHYSPHERE의 음악과 효과음. 타이틀·메인 게임 BGM 2곡과 잠수구 내부의 소나, 적 어뢰, 심해 생물, 수면과 질식 등 게임 상황별 효과음을 제작했다.",
+    "role": "음악 / SFX",
+    "form": "게임",
+    "venue": "2025 PlayX4 · 2025 BIC Festival · 2025 Beaver Rocks · 2026 TIGS",
+    "by": "base0",
+    "date": "2024 —",
+    "credits": "Music · SFX minjisan · Sound issyun",
+    "media": [
+      {
+        "type": "audio",
+        "src": "assets/works/bathysphere/bgm/title.mp3",
+        "caption": "BGM — Title Theme (2:09)"
+      },
+      {
+        "type": "audio",
+        "src": "assets/works/bathysphere/bgm/maingame.mp3",
+        "caption": "BGM — Main Game (5:04)"
+      },
+      {
+        "type": "sfx",
+        "label": "SFX — 게임 내 효과음",
+        "items": [
+          {
+            "name": "Wake Up",
+            "src": "assets/works/bathysphere/sfx/wakeup.mp3",
+            "dur": "2.3s"
+          },
+          {
+            "name": "Sonar Ping",
+            "src": "assets/works/bathysphere/sfx/sonar-ping.mp3",
+            "dur": "0.8s"
+          },
+          {
+            "name": "Trill",
+            "src": "assets/works/bathysphere/sfx/trill.mp3",
+            "dur": "8.6s"
+          },
+          {
+            "name": "Enemy Torpedo Launch",
+            "src": "assets/works/bathysphere/sfx/torpedo-launch.mp3",
+            "dur": "10.0s"
+          },
+          {
+            "name": "Enemy Torpedo",
+            "src": "assets/works/bathysphere/sfx/torpedo.mp3",
+            "dur": "19.3s"
+          },
+          {
+            "name": "Gulper",
+            "src": "assets/works/bathysphere/sfx/gulper.mp3",
+            "dur": "6.9s"
+          },
+          {
+            "name": "Fish",
+            "src": "assets/works/bathysphere/sfx/fish.mp3",
+            "dur": "6.8s"
+          },
+          {
+            "name": "Suffocation",
+            "src": "assets/works/bathysphere/sfx/suffocation.mp3",
+            "dur": "3.8s"
+          },
+          {
+            "name": "Jam",
+            "src": "assets/works/bathysphere/sfx/jam.mp3",
+            "dur": "0.9s"
+          },
+          {
+            "name": "Box Open",
+            "src": "assets/works/bathysphere/sfx/box-open.mp3",
+            "dur": "0.7s"
+          },
+          {
+            "name": "Box Close",
+            "src": "assets/works/bathysphere/sfx/box-close.mp3",
+            "dur": "0.7s"
+          },
+          {
+            "name": "Pick Up",
+            "src": "assets/works/bathysphere/sfx/pickup.mp3",
+            "dur": "0.4s"
+          },
+          {
+            "name": "Place",
+            "src": "assets/works/bathysphere/sfx/place.mp3",
+            "dur": "0.4s"
+          },
+          {
+            "name": "Clock Tick",
+            "src": "assets/works/bathysphere/sfx/clock-tick.mp3",
+            "dur": "0.6s"
+          },
+          {
+            "name": "Sleep",
+            "src": "assets/works/bathysphere/sfx/sleep.mp3",
+            "dur": "1.5s"
+          },
+          {
+            "name": "Can't Sleep",
+            "src": "assets/works/bathysphere/sfx/cant-sleep.mp3",
+            "dur": "0.5s"
+          },
+          {
+            "name": "Yawn",
+            "src": "assets/works/bathysphere/sfx/yawn.mp3",
+            "dur": "1.7s"
+          },
+          {
+            "name": "Die",
+            "src": "assets/works/bathysphere/sfx/die.mp3",
+            "dur": "2.1s"
+          },
+          {
+            "name": "Lose",
+            "src": "assets/works/bathysphere/sfx/lose.mp3",
+            "dur": "2.1s"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "bathysphere",
     "title": "BATHYSPHERE",
     "genre": "Originals",
@@ -545,7 +835,7 @@ const defaultWorks = [
     "date": "2025 —",
     "note": "2026 TIGS Brain Spark Nominated",
     "credits": "Director minjisan · Game Design: minjisan·elsaABBA · Programmer Cho WoongOh·Shim Kyubeom · Art Baehatrice · Sound issyun",
-    "youtube": "https://youtu.be/XC0J9myfhRk?si=wfvOqEWuEUeyHjBZ",
+    "youtube": "https://youtu.be/V1bWjKIx1ZM?si=zMjCAcjx0s7JlsAf",
     "thumb": "assets/works/bathysphere/BTSP_Scr_1.png",
     "by": "base0",
     "media": [
@@ -1517,7 +1807,7 @@ const defaultWorks = [
     ],
     "description": "Florence + The Machine <How Big, How Blue, How Beautiful>의 팬메이드 부클릿"
   }
-];
+];;;;;
 
 function getThumb(work) {
   if (typeof thumbMap !== 'undefined' && thumbMap[work.id]) return thumbMap[work.id];
@@ -1618,8 +1908,14 @@ function saveCareer() {
   try { localStorage.setItem(careerStorageKey, JSON.stringify(career)); } catch {}
 }
 
+const genreOrder = ['Originals', 'Sound', 'Video', 'Design'];
 function getGenres() {
-  return [...new Set(works.map((work) => work.genre.split('/')[0].trim()).filter(Boolean))];
+  const found = [...new Set(works.map((work) => work.genre.split('/')[0].trim()).filter(Boolean))];
+  return found.sort((a, b) => {
+    const ia = genreOrder.indexOf(a);
+    const ib = genreOrder.indexOf(b);
+    return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+  });
 }
 
 function renderAll() {
@@ -1813,7 +2109,7 @@ function buildMediaItems(work) {
   const ytId2 = extractYouTubeId(work.youtube2 || '');
   if (ytId2) items.push({ type: 'youtube', src: ytId2, localThumb: '', useCustomThumb: false });
   if (Array.isArray(work.media) && work.media.length) {
-    items.push(...work.media.filter((m) => m.src));
+    items.push(...work.media.filter((m) => m.src || m.type === 'sfx'));
   } else {
     const src = work.type === 'image' ? (getThumb(work) || work.src) : work.src;
     if (src) items.push({ type: work.type, src });
@@ -1835,7 +2131,14 @@ function renderMediaItem(item, title) {
     return `<iframe src="${escapeHtml(item.src)}" title="${escapeHtml(title)} PDF preview"></iframe>`;
   }
   if (item.type === 'video') {
-    return `<video src="${escapeHtml(item.src)}" controls playsinline></video>`;
+    const poster = item.poster ? ` poster="${escapeHtml(item.poster)}"` : '';
+    return `<video src="${escapeHtml(item.src)}"${poster} controls playsinline preload="metadata"></video>`;
+  }
+  if (item.type === 'sfx') {
+    const rows = (item.items || [])
+      .map((s) => `<button class="sfx-btn" type="button" data-src="${escapeHtml(s.src)}"><span class="sfx-name">${escapeHtml(s.name)}</span><span class="sfx-dur">${escapeHtml(s.dur || '')}</span></button>`)
+      .join('');
+    return `<div class="sfx-board">${item.label ? `<p class="sfx-label">${escapeHtml(item.label)}</p>` : ''}<div class="sfx-list">${rows}</div></div>`;
   }
   if (item.type === 'audio') {
     return `<div class="audio-stage"><audio src="${escapeHtml(item.src)}" controls></audio></div>`;
@@ -1848,7 +2151,12 @@ function renderDetailMedia(work) {
   if (!items.length) {
     return `<p class="empty-media">이미지 준비중</p>`;
   }
-  return items.map((item) => `<div class="media-item">${renderMediaItem(item, work.title)}</div>`).join('');
+  return items
+    .map((item) => {
+      const caption = item.caption ? `<p class="media-caption">${escapeHtml(item.caption)}</p>` : '';
+      return `<div class="media-item">${renderMediaItem(item, work.title)}${caption}</div>`;
+    })
+    .join('');
 }
 
 function fillForm(work) {
@@ -1930,6 +2238,8 @@ async function getFormWork() {
 
   const pathLines = fields.mediaPathsArea.value.trim().split('\n').map((s) => s.trim()).filter(Boolean);
   mediaArr.push(...pathLines.map((p) => ({ type: guessMediaType(p), src: p })));
+  // 효과음 보드는 에디터에서 편집하지 않으므로 기존 것을 그대로 유지
+  mediaArr.push(...(existing?.media || []).filter((m) => m.type === 'sfx'));
 
   const src = mediaArr[0]?.src || '';
   const type = mediaArr[0]?.type || fields.type.value;
@@ -2254,6 +2564,24 @@ if (isEditorPage) {
     renderEditorCareerList();
   }
 }
+// 효과음 보드: 버튼을 누르면 재생, 재생 중 다시 누르면 정지
+const sfxPlayer = new Audio();
+sfxPlayer.addEventListener('ended', () => {
+  detailMedia.querySelectorAll('.sfx-btn.playing').forEach((b) => b.classList.remove('playing'));
+});
+detailMedia.addEventListener('click', (event) => {
+  const btn = event.target.closest('.sfx-btn');
+  if (!btn) return;
+  const wasPlaying = btn.classList.contains('playing');
+  detailMedia.querySelectorAll('.sfx-btn.playing').forEach((b) => b.classList.remove('playing'));
+  sfxPlayer.pause();
+  if (wasPlaying) return;
+  sfxPlayer.src = btn.dataset.src;
+  sfxPlayer.currentTime = 0;
+  sfxPlayer.play().catch(() => {});
+  btn.classList.add('playing');
+});
+
 // 상세 페이지는 #work/<id> 해시를 가지므로 뒤로가기로 닫히고, 링크로 바로 열 수 있다
 function closeDialog() {
   if (history.state?.work) {
@@ -2275,6 +2603,7 @@ dialog.addEventListener('cancel', (event) => {
 });
 dialog.addEventListener('close', () => {
   detailMedia.querySelectorAll('audio, video').forEach((el) => el.pause());
+  sfxPlayer.pause();
   detailMedia.innerHTML = '';
 });
 
